@@ -1,0 +1,1263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aadaaminte Chayakada</title>
+ <link href="https://www.ackd.in/assets/fonts/Headliner.ttf">
+ <link href="https://fonts.googleapis.com/css?family=Allerta+Stencil|Fredericka+the+Great|Prata|Oswald:700" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=Playfair+Display:400,700,900,400italic,700italic,900italic|Droid+Serif:400,700,400italic,700italic" rel="stylesheet" type="text/css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="style.css<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">">
+<style type="text/css">
+    *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:url("https://www.ackd.in/assets/img/bg6.jpg");
+    font-family:Georgia, serif;
+}
+
+.main{
+    width:75%;
+    margin:auto;
+}
+.top-right{
+    width:75%;
+    margin:auto;
+    text-align:right;
+    padding-top:20px;
+}
+.top-right img{
+    height:40px;
+}
+
+/* HEADER */
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:40px 0;
+}
+
+.logo-box img{
+    height:150px;
+    border-radius:50%;
+}
+@font-face{
+    font-family: 'headfont';
+    src: url('fonts/Headliner.ttf') format('truetype');
+}
+
+.title-box h1{
+    
+    font-weight:bold;
+    font-family: headfont !important;
+    src: url(https://www.ackd.in/assets/fonts/Headliner.ttf);
+    font-size: 6em;
+    color: #000;
+}
+.date-box{
+    width:200px;
+    border:2px solid #000;
+    outline:2px solid #000;
+    outline-offset:3px;
+    text-align:center;
+    padding:18px;
+}
+
+.date-box h2{
+    font-size:75px;
+    line-height:1;
+    font-family:'Allerta Stencil', sans-serif;
+}
+
+.date-box p{
+    font-size:22px;
+    margin-top:10px;
+}
+.social{
+    margin-top:10px;
+}
+
+.social i{
+    font-size:22px;
+    margin:0 5px;
+    cursor:pointer;
+}
+
+.contact-row{
+    margin-top: 10px;
+    margin-bottom: 0px;
+    border-top: 1px solid #000;
+    height: 30px;
+    width: 100%;
+    border-bottom:1px solid #000;
+}
+.left-contact{
+    text-align:left;
+}
+
+.right-contact{
+    text-align:right;
+    margin:-10px;
+}
+.navbar{
+    width:100%;
+    margin:auto;
+    text-align:center;
+    padding:25px 0;
+    border-bottom:2px solid #333;
+}
+
+.navbar a{
+    text-decoration:none;
+    color:#222;
+    margin:0 15px;
+    font-size:16px;
+
+}
+
+/* GALLERY */
+
+.gallery-section{
+    display:flex;
+    gap:10px;
+    margin-top:40px;
+}
+
+.left-gallery{
+    width:60%;
+}
+
+.left-gallery img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.right-gallery{
+    width:40%;
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.small-img{
+    width:48%;
+}
+
+.small-img img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.bottom-img{
+    width:100%;
+}
+
+.bottom-img img{
+    width:100%;
+    height:260px;
+    object-fit:cover;
+}
+.swiper{
+    width:100%;
+    height:100%;
+}
+
+.swiper-slide img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+}
+
+.left-gallery{
+    height:520px;
+}
+
+.small-img{
+    height:290px;
+}
+
+.bottom-img{
+    height:220px;
+}
+
+.swiper-button-next,
+.swiper-button-prev{
+    color:#fff;
+    transform:scale(.7);
+}
+
+/* WHY */
+
+.why-section{
+    margin-top:50px;
+
+}
+
+.why-section h2{
+    text-align:center;
+    margin-bottom:30px;
+    font-family: goliath !important;
+    font-size: 3.2em;
+    line-height: 1em;
+    font-weight:700;
+    text-transform: uppercase;
+
+}
+
+.why-content{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    border-bottom: 2px solid #484848;
+    padding-bottom:40px;
+}
+@font-face{
+    font-family: 'oldpara';
+    src: url('fonts/oldpara.ttf') format('truetype');
+}
+
+.why-content p{
+    font-size: 15px;
+    line-height:21px;
+    font-family: oldpara !important;
+}
+
+/* ARTICLES */
+
+.article-section{
+    font-family: 'Allerta Stencil', sans-serif;
+    font-size: 13px;
+    line-height: 21px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    margin-top:60px;
+    padding-bottom:80px;
+    position: relative;
+    min-height: 1px;
+    padding-right: 15px;
+    padding-left: 15px;
+    float: left;
+
+}
+
+.article-box h2{
+    color: #000;
+    text-align: left;
+    font-family: goliath !important;
+    font-size: 3.2em;
+    line-height: 1em;
+    font-weight: 700;
+}
+
+.article-box p{
+    font-size:15px;
+        text-align: justify;
+    color: #463715;
+}
+.featured-food{
+    width:75%;
+    margin:60px auto;
+    display:flex;
+    gap:40px;
+}
+
+.food-left{
+    width:60%;
+    position:relative;
+}
+
+.food-left img{
+    width:100%
+    height:auto;
+    object-fit:cover;
+}
+
+.food-right{
+    width:40%;
+    display:flex;
+    flex-direction:column;
+    gap:40px;
+}
+
+.food-card{
+    position:relative;
+}
+
+.food-card img{
+    width:100%;
+    height:400px;
+    object-fit:cover;
+}
+
+.food-info{
+    background:#d8be97;
+    padding:25px;
+}
+.food-info-1{
+    background:#d8be97;
+    padding:25px;
+    position:absolute;
+    left:30px;
+    bottom:150px;
+}
+.food-info-2{
+    background:#d8be97;
+    padding:25px;
+    position:absolute;
+    left:30px;
+    bottom:5px;
+}
+.food-info-3{
+    background:#d8be97;
+    padding:25px;
+    position:absolute;
+    left:30px;
+    bottom:5px;
+}
+
+
+.food-info h3{
+    font-size: 20px;
+}
+
+.food-tag{
+    position:absolute;
+    left:30px;
+    bottom:110px;
+    background:#d8be97;
+    padding:10px 20px;
+}
+.food-tag-1{
+    position:absolute;
+    left:40px;
+    bottom:220px;
+    background:#d8be97;
+    padding:10px 20px;
+}
+.food-tag-2{
+    position:absolute;
+    left:40px;
+    bottom:80px;
+    background:#d8be97;
+    padding:10px 20px;
+}
+.food-tag-3{
+    position:absolute;
+    left:40px;
+    bottom:75px;
+    background:#d8be97;
+    padding:10px 20px;
+}
+.menu-section{
+    width:75%;
+    margin:auto;
+}
+
+.menu-section h2{
+    font-size:70px;
+    margin-bottom:40px;
+}
+
+.menu-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:30px;
+}
+
+.menu-item{
+    width:250px;
+    height:250px;
+    border-radius:50%;
+    overflow:hidden;
+    border:18px solid #9d9d9d;
+    margin:auto;
+    background-position:center center;
+}
+
+.menu-item img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+.founder-container{
+    width:90%;
+    margin:auto;
+    padding:50px 0;
+}
+
+.magazine{
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr;
+    gap:40px;
+    align-items:start;
+}
+
+.left h1{
+    font-size:3.2em;
+    line-height:1em;
+    font-weight:900;
+    text-transform:uppercase;
+    margin-bottom:40px;
+    color: #000;
+    text-align: left;
+    font-family: goliath !important;
+    
+    
+}
+
+.left h3,
+.center-text h3,
+.right h3{
+    margin-bottom: 10px;
+    font-weight: 700;
+    font-family: oldpara !important;
+    font-size: 15px;
+}
+}
+
+.left p,
+.center-text p,
+.right p{
+    line-height:21px;
+    margin-bottom:35px;
+    text-align: justify;
+    color: #463715;
+    font-family: oldpara !important;
+    font-size: 15px;
+}
+
+.center{
+    text-align:center;
+}
+
+.center img{
+    width:100%;
+    max-width:500px;
+    display:block;
+    margin:auto;
+    box-shadow:0 0 20px rgba(0,0,0,.3);
+}
+
+.bottom-line{
+    width:100%;
+    height:2px;
+    background:#555;
+    margin-top:40px;
+}
+
+/* Tablet */
+
+@media(max-width:992px){
+
+.magazine{
+    grid-template-columns:1fr;
+}
+
+.left h1{
+    font-size:3rem;
+}
+
+.center img{
+    max-width:400px;
+}
+
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.left h1{
+    font-size:2.2rem;
+}
+
+.left p,
+.center-text p,
+.right p{
+    font-size:1rem;
+}
+
+}
+.review-section{
+    width:75%;
+    margin:80px auto;
+    display:flex;
+    justify-content:space-evenly;
+    align-items:center;
+    }
+
+.review-section img{
+    width:150px;
+}
+footer{
+    width:75%;
+    margin:80px auto;
+    
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr 1fr;
+    gap:40px;
+}
+
+.footer-grid h1{
+    margin-bottom:20px;
+    color: #000;
+    text-decoration: underline;
+    font-size: 1.7em;
+    line-height: 1.3em;
+    font-weight: 500;
+    font-family: 'Oswald', sans-serif;
+}
+
+.footer-grid input{
+    width:100%;
+    padding:15px;
+}
+
+.footer-grid button{
+    margin-top:20px;
+    padding:15px 20px;
+}
+
+.footer-grid ul{
+    list-style:none;
+}
+
+.footer-grid li{
+    margin-bottom:15px;
+}
+.footer-grid img{
+    height: 150px;
+    margin-bottom: 10px;
+}
+.pull-feft {
+    float: left !important;
+        color: #463715;
+}
+.btn-default {
+    background-color: rgba(250, 245, 255, 0.51);
+    box-shadow: 0px 0px 16px -4px;
+    margin: 6px;
+}
+.btn {
+    display: inline-block;
+    padding: 6px 12px;
+    margin-bottom: 0;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.42857143;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: middle;
+    -ms-touch-action: manipulation;
+    touch-action: manipulation;
+    cursor: pointer;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    background-image: none;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    }
+    
+    .media-body, {
+    display: table-cell;
+    vertical-align: top;
+    overflow: hidden;
+    zoom: 1;
+    width: 10000px;
+    color: #463715;
+    border:2px solid black;
+}
+.media-heading {
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+#footer-grid h3 {
+    background: rgba(217, 217, 217, 0.51);
+    box-shadow: 0 0 16px -4px;
+    padding: 8px;
+}
+/* ORDER BUTTON */
+
+.order-btn{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    background:#f5b400;
+    color:black;
+    font-weight:bold;
+    padding:12px 20px;
+    cursor:pointer;
+}
+
+/* TABLET */
+
+@media(max-width:768px){
+
+    .main{
+        width:95%;
+    }
+
+    .header{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .title-box h1{
+        font-size:42px;
+        text-align:center;
+    }
+
+    .gallery-section{
+        flex-direction:column;
+    }
+
+    .left-gallery,
+    .right-gallery{
+        width:100%;
+    }
+
+    .why-content,
+    .article-section{
+        grid-template-columns:1fr;
+    }
+
+    .why-section h2,
+    .article-box h2{
+        font-size:38px;
+    }
+
+    .why-content p,
+    .article-box p{
+        font-size:18px;
+    }
+
+    .navbar a{
+        display:block;
+        margin:10px 0;
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:480px){
+
+    .title-box h1{
+        font-size:30px;
+    }
+
+    .date-box{
+        width:140px;
+    }
+
+    .date-box h2{
+        font-size:50px;
+    }
+
+    .why-section h2,
+    .article-box h2{
+        font-size:28px;
+    }
+}
+@media(max-width:768px){
+
+    .featured-food,
+    .founder{
+        display:block;
+    }
+
+    .food-left,
+    .food-right{
+        width:100%;
+    }
+
+    .food-left img{
+        height:500px;
+    }
+
+    .menu-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr;
+        text-align:center;
+    }
+
+    .review-section{
+        flex-wrap:wrap;
+        gap:30px;
+    }
+
+    .founder h2{
+        font-size:40px;
+    }
+}
+
+@media(max-width:480px){
+
+    .menu-grid{
+        grid-template-columns:1fr;
+    }
+
+    .menu-item{
+        width:220px;
+        height:220px;
+    }
+
+    .review-section{
+        flex-direction:column;
+    }
+}
+</style>
+</head>
+<body>
+    <div class="top-right">
+    <a href="#">
+        <img src="https://www.ackd.in/assets/img/order.png" alt="Orderonline">
+    </a>
+</div>
+
+<div class="main">
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <div class="logo-box">
+            <img src="https://www.ackd.in/assets/img/logo.png" alt="Logo">
+        </div>
+
+        <div class="title-box">
+            <h1>AADAAMINTE CHAYAKADA</h1>
+        </div>
+
+       <div class="date-box">
+
+<h2 id="dateNumber"></h2>
+
+<p id="dayName"></p>
+
+<div class="social">
+<i class="fa fa-facebook"></i>
+<span>|</span>
+<i class="fa fa-instagram"></i>
+</div>
+
+</div>
+
+    </header>
+
+    <div class="contact-row">
+        <div class="left-contact">
+        <span>Calicut : +91 495 2365800</span></div>
+         <div class="right-contact">
+        <span>Dubai : +971 4586565</span>
+    </div>
+    </div>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Food-Basket</a>
+        <a href="#">Franchise</a>
+        <a href="#">Careers</a>
+        <a href="#">Gallery</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <!-- GALLERY -->
+<section class="gallery-section">
+
+    <!-- LEFT BIG SLIDER -->
+    <div class="left-gallery">
+        <div class="swiper leftSwiper">
+            <div class="swiper-wrapper">
+
+                <div class="swiper-slide"><img src="https://www.ackd.in/loginpanel/uploads/gallery/THEME_C_5c781adddfd6a.jpg"></div>
+                <div class="swiper-slide"><img src="https://www.ackd.in/loginpanel/uploads/gallery/THEME_C_5c781bbc5b0f3.jpg?ss55"></div>
+                <div class="swiper-slide"><img src="https://www.ackd.in/loginpanel/uploads/gallery/THEME_C_5c781b91e75f5.jpg?ss4"></div>
+                <div class="swiper-slide"><img src="https://www.ackd.in/loginpanel/uploads/gallery/THEME_C_5c781b01413ab.jpg?ss3"></div>
+                <div class="swiper-slide"><img src="https://www.ackd.in/loginpanel/uploads/gallery/THEME_C_5c780b5ced94e.jpg?s213"></div>
+                <div class="swiper-slide"><img src="https://www.ackd.in/loginpanel/uploads/gallery/THEME_C_5c781be6ccad5.jpg?ss6"></div>
+
+            </div>
+
+            <div class="swiper-button-next left-next"></div>
+            <div class="swiper-button-prev left-prev"></div>
+        </div>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="right-gallery">
+
+        <!-- TOP LEFT -->
+        <div class="small-img">
+            <div class="swiper foodSwiper">
+                <div class="swiper-wrapper">
+
+                    <div class="swiper-slide">
+                        <img src="https://www.ackd.in/loginpanel/uploads/gallery/THEME_C_5c781da8d910d.jpg?b2">
+                    </div>
+
+                    <div class="swiper-slide">
+                        <img src="https://www.ackd.in/loginpanel/uploads/gallery/THEME_C_5c781c00634ad.jpg?b">
+                    </div>
+
+                </div>
+
+                <div class="swiper-button-next food-next"></div>
+                <div class="swiper-button-prev food-prev"></div>
+            </div>
+        </div>
+
+        <!-- TOP RIGHT -->
+        <div class="small-img">
+            <div class="swiper snackSwiper">
+                <div class="swiper-wrapper">
+
+                    <div class="swiper-slide">
+                        <img src="https://www.ackd.in/loginpanel/uploads/gallery/THEME_C_5c781e0d9d098.jpg?c1">
+                    </div>
+
+                    <div class="swiper-slide">
+                        <img src="https://www.ackd.in/loginpanel/uploads/gallery/THEME_C_5c781e54d99cc.jpg?c3">
+                    </div>
+
+                    <div class="swiper-slide">
+                        <img src="https://www.ackd.in/loginpanel/uploads/gallery/THEME_C_5c781e33e10df.jpg?c2">
+                    </div>
+
+                </div>
+
+                <div class="swiper-button-next snack-next"></div>
+                <div class="swiper-button-prev snack-prev"></div>
+            </div>
+        </div>
+
+        <!-- BOTTOM -->
+        <div class="bottom-img">
+            <div class="swiper drinkSwiper">
+
+                <div class="swiper-wrapper">
+
+                    <div class="swiper-slide">
+                        <img src="https://www.ackd.in/loginpanel/uploads/gallery/THEME_C_5c781edd5fd1e.jpg?c444">
+                    </div>
+
+                    <div class="swiper-slide">
+                        <img src="https://www.ackd.in/loginpanel/uploads/gallery/THEME_C_5c781ebe230df.jpg?c33">
+                    </div>
+
+                    <div class="swiper-slide">
+                        <img src="https://www.ackd.in/loginpanel/uploads/gallery/THEME_C_5c781e77ad888.jpg?cc1">
+                    </div>
+
+                </div>
+
+                <div class="swiper-button-next drink-next"></div>
+                <div class="swiper-button-prev drink-prev"></div>
+
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- WHY SECTION -->
+
+    <section class="why-section">
+
+        <h2>WHY AADAAMINTE CHAYAKADA</h2>
+
+        <div class="why-content">
+
+            <p>
+                For some people, food is not the means to survive, it’s their life. Even after they are done with their three staple meals, they have to hog on food and keep dreaming about the food they are going to have. (Already salivating?). Adam is also that kind of person who loves to eat varieties of meals and wonder the food lovers with his preparation in different tastes.He found the real smell of meal in the kitchen of Malabar.Destination to destination, Adam has tasted and
+            </p>
+
+            <p>
+                studied the style of each dish in his table. He used to start preparing these styles in his kitchen. And he loves to make varieties of food for everyone. Around all these food and preparation, Adam realized that a restaurant can utilize his talent of food making and can give styles of variety meals to the customers. ‘Aadaaminte chayakada’ was born from this thought. Being a true Malabari at heart, these dishes were then redesigned to impress the Moplah taste buds.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ARTICLE SECTION -->
+
+    <section class="article-section">
+
+        <div class="article-box">
+
+            <h2>
+                ALBUDHA NOMBTHURA :
+                STEPPING STONE TO
+                KOZHIKODE FOOD
+                INDUSTRY
+            </h2>
+
+            <p>
+                Aadaaminte Albudha Nombthura’ was Adam’s stepping stone to Kozhikode food industry. It became a bit of sensation. Needless to say, everybody loved everything about it. It entered the to-do list of people outside Kozhikode during the month of Ramadan. Along with home-style favorites we, Adam’s crew offer our guests a wide variety of ethnic tastes and flavors that include our traditional family recipes. The taste of each dish has become famous with its name and taste. Adam gives an uncommon name for his dishes. Peridatha Chicken Fry, Chicken Pottitherichadh, Bejaraya Brain Fry are some of the dishes. We call our menu ‘Fusion Cuisine’ as we combine the tastes of different countries with ours into something worth trying. On weekend mornings, we invite our guests to rise and shine for our endless breakfast buffet, which features ‘The Royal Malabar Naastha’.
+            </p>
+
+        </div>
+
+        <div class="article-box">
+
+            <h2>
+                ADAM'S CHAYAKADA IS A
+                CLEAR CUT SET TO KEEP UP
+                KOZHIKODE FOOD
+                TRADITION
+            </h2>
+
+            <p>
+                Along with age old authentic recipes, Aadaaminte chayakada kitchen team also takes pride in whipping up new recipes that emphasize bolder flavors without compromising the freshness and scratch-made quality which they are known for. Adam also brings the taste of ‘Aadaaminte chayakada’ in to the Dubai with the ‘thakkaram’. It becomes fame in the city of Dubai for its taste of real. Today ‘Aadaaminte chayakada’ becomes a well-known restaurant for food lovers. Because our commitment to our guests doesn’t stop with our food. We believe in providing outstanding hospitality too. Each day we strive to deliver a pleasurable and interesting dining experience for our guests. We make sure people have a good time so that Aadaaminte chayakada is always somewhere people want to come back to. We believe that the beginning is the most important part. Begin with our amazing starters!
+            </p>
+
+        </div>
+
+    </section>
+
+</div>
+<section class="featured-food">
+
+    <div class="food-left">
+
+        <img src="https://www.ackd.in/loginpanel/uploads/gallery/THEME_C_5c781f16ad4d4.jpg?CHATTICHORU">
+
+        <div class="food-tag-1">MUST TRY</div>
+
+        <div class="food-info-1">
+            <h3>CHATTICHORU</h3>
+        </div>
+
+    </div>
+
+    <div class="food-right">
+
+        <div class="food-card">
+
+            <img src="https://www.ackd.in/loginpanel/uploads/gallery/THEME_C_5c781fa040a50.jpg?CHOTTUMPATHRAM">
+
+            <div class="food-tag-2">MUST TRY</div>
+
+            <div class="food-info-2">
+                <h3>CHOTTUMPATHRAM</h3>
+                <p>qwe.</p>
+            </div>
+
+        </div>
+
+        <div class="food-card">
+
+            <img src="https://www.ackd.in/loginpanel/uploads/gallery/THEME_C_5c781f5b44060.jpg?BAMBOO%20BIRYANI">
+
+            <div class="food-tag-3">MUST TRY</div>
+
+            <div class="food-info-3">
+                <h3>BAMBOO BIRIYANI</h3>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<section class="menu-section">
+
+    <h2>THE MENU</h2>
+
+    <div class="menu-grid">
+
+        <div class="menu-item">
+            <img src="https://www.ackd.in/loginpanel/uploads/gallery/FC_5c78266c5f0c7.jpg">
+        </div>
+
+        <div class="menu-item">
+            <img src="https://www.ackd.in/loginpanel/uploads/gallery/FC_5c78274fe5cb4.jpg">
+        </div>
+
+        <div class="menu-item">
+            <img src="https://www.ackd.in/loginpanel/uploads/gallery/FC_5c7827e18a526.jpg">
+        </div>
+
+        <div class="menu-item">
+            <img src="https://www.ackd.in/loginpanel/uploads/gallery/FC_5c78282aae287.jpg">
+        </div>
+
+        <div class="menu-item">
+            <img src="https://www.ackd.in/loginpanel/uploads/gallery/FC_5c78286b0b03f.jpg">
+        </div>
+
+        <div class="menu-item">
+            <img src="https://www.ackd.in/loginpanel/uploads/gallery/FC_5c782960da0a2.jpg">
+        </div>
+
+        <div class="menu-item">
+            <img src="https://www.ackd.in/loginpanel/uploads/gallery/FC_5c78298d2d61e.jpg">
+        </div>
+
+        <div class="menu-item">
+            <img src="https://www.ackd.in/loginpanel/uploads/gallery/FC_5c7829d358dbf.jpg">
+        </div>
+
+    </div>
+
+</section>
+<div class="founder-container">
+
+<div class="magazine">
+
+    <!-- LEFT COLUMN -->
+
+    <div class="left">
+
+        <h1>
+            FOLLOW YOUR PASSION; SAYS FOUNDER,
+            CEO ACKD FOOD FACTORY
+        </h1>
+
+        <h3>Leadership Style</h3>
+
+        <p>
+            "My leadership style is very different I ​​​ Do not believe in a hierarchical system and there is no corporate ladder in my firm. So from the housekeeping staff to the chefs all of them report to me and I treat them all as equal. All decisions are taken as a whole and is everyone's responsibility.
+        </p>
+
+        <h3>Handling Challenges</h3>
+
+        <p>
+            Managing the expectations of people is something I have to deal with every day . Customers drop into my place with high expectations and it's difficult to live up to all of them. The biggest challenge is convincing people and handling the egos . Everyday is a learning process for me,I take only positive suggestions from the staff. I am a hands-on person, always on the floor and learning new things everyday.
+        </p>
+
+    </div>
+
+    <!-- CENTER COLUMN -->
+
+    <div class="center">
+
+        <img src="https://www.ackd.in/assets/img/ceo.png" alt="Founder">
+
+
+        <div class="center-text">
+
+            <h3>Success Mantra</h3>
+
+            <p>
+               Managing the branches in Calicut and Dubai is a tough job that reqires a lot of hard work.but I would say smart work is eqaully important.Smart work combined with hard work yield success.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- RIGHT COLUMN -->
+
+    <div class="right">
+
+        <h3>The Balancing Act</h3>
+
+        <p>
+            Iam a very aggressive businesssman and I do not like to combine my personal life with professional life.The transformation from an investment banker to a restaurateur ha sbee a huge shift for me but food is passion,I enjoy a lot.It's lessstressful,I travel a lot as a food traveller and the experience is truly enriching and relaxing.
+        </p>
+
+        <h3>The Inspiration</h3>
+
+        <p>
+            I look up to my father and grandfather from whom I have learnt the work Ethics.They were traders but transparency and truthfulness in business is something they value most and have instilled in me.One needs to treat thier customers well,guage customer feeddback based on body language.
+        </p>
+
+        <h3>To The Youngsters</h3>
+
+        <p>
+            Whatever be your business,do it whole heartedly and results will come naturally.Failures happen but do not stop, persevere ans success will be yours.Ethics and transparency is a must in business today.More importantly,treat your people well and they will in turn treat your business well
+        </p>
+
+    </div>
+
+</div>
+
+<div class="bottom-line"></div>
+
+</div>
+
+<section class="review-section">
+
+    <img src="https://www.ackd.in/assets/pdimages/o1.png">
+    <img src="https://www.ackd.in/assets/pdimages/o2.png">
+    <img src="https://www.ackd.in/assets/pdimages/o3.png">
+    <img src="https://www.ackd.in/assets/pdimages/o4.png">
+
+</section>
+<footer>
+
+<div class="footer-grid">
+
+    <div>
+        <img src="https://www.ackd.in/assets/img/logo.png">
+    </div>
+
+    <div>
+
+        <h1>Enquiry</h1>
+
+        <input type="text" placeholder="Phone Number">
+
+        <button>Request Call Back</button>
+
+    </div>
+
+    <div>
+
+        <h1>Site Map</h1>
+
+        <ul>
+            <li class="pull-feft">
+                <a class="btn btn-default">Home</a>
+            </li> 
+            <li class="pull-feft">
+             <a class="btn btn-default">About</a>
+             </li> 
+            <li class="pull-feft">
+             <a class="btn btn-default">Menu</a>
+         </li> 
+            <li class="pull-feft">
+             <a class="btn btn-default">Gallery</a>
+         </li>
+            <li class="pull-feft">
+             <a class="btn btn-default">Franchise</a>
+         </li> 
+            <li class="pull-feft">
+                <a class="btn btn-default">Careers</a>
+            </li> 
+            <li class="pull-feft">
+                <a class="btn btn-default">Contact</a>
+            </li>
+            <li class="pull-feft">
+                <a class="btn btn-default">Privacy Policy</a>
+            </li>  
+        </ul>
+
+    </div>
+
+    <div>
+
+        <h1>Contact</h1>
+        <div class="media-body">
+            <h3 class="media-heading">
+               CALICUT<br><a href="https://goo.gl/maps/vLvsmgLwMwdcAzL16" target="_blank"> Opp. Corporation Office, Beach Road   </a> <br>
+              <a href="tel:+91 495-2365800"> +91 495 2365800  </a>
+              <a href="tel:+91 90612 2332">+91 90612 2332</a>
+              <br><br>
+              <a href="https://goo.gl/maps/mzghfyiMgAKAQ7MaA" target="_blank"> Opp. Presentation High School, Mavoor Road, Chevayoor</a>
+              <a href="tel:+91 495-2356060">+91 495-2356060</a><br>
+              <a href="tel:+91 90720 24141">+91 90720 24141</a>
+              <br><br>
+              <a href="https://goo.gl/maps/7csaXpeQXbEyna2QA"> Near Govt. Homeo College, Karaparamba</a><br>
+              <a href="tel:+91 495-2374700">+91 495-2374700</a>
+              <a href="tel:+91 8304 024 715">+91 8304 024 715</a>
+              <br><br>
+              <a href="https://maps.app.goo.gl/4Hh9VfqtoC4CaXFq7"> Malaparamba Bypass Junction</a><br>
+              <a href="tel:+91 495-2992255">+91 495-2992255</a><br>
+              <a href="tel:+91 90720 44141">+91 90720 44141</a>
+           </h3> 
+
+       </div>
+
+    
+    </div>
+
+</div>
+
+</footer>
+
+<div class="order-btn">
+    ORDER ONLINE
+</div>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+    const today = new Date();
+
+document.getElementById("dateNumber").innerHTML =
+today.getDate();
+
+document.getElementById("dayName").innerHTML =
+today.toLocaleDateString("en-US",{weekday:"long"});
+
+
+new Swiper(".leftSwiper",{
+    loop:true,
+    autoplay:{
+        delay:3000,
+    },
+    navigation:{
+        nextEl:".left-next",
+        prevEl:".left-prev",
+    }
+});
+
+new Swiper(".foodSwiper",{
+    loop:true,
+    autoplay:{
+        delay:2500,
+    },
+    navigation:{
+        nextEl:".food-next",
+        prevEl:".food-prev",
+    }
+});
+
+new Swiper(".snackSwiper",{
+    loop:true,
+    autoplay:{
+        delay:2500,
+    },
+    navigation:{
+        nextEl:".snack-next",
+        prevEl:".snack-prev",
+    }
+});
+
+new Swiper(".drinkSwiper",{
+    loop:true,
+    autoplay:{
+        delay:2500,
+    },
+    navigation:{
+        nextEl:".drink-next",
+        prevEl:".drink-prev",
+    }
+});
+
+</script>
+
+</body>
+</html>
